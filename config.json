@@ -1,0 +1,13 @@
+{
+  "brand": "First Shot Japan",
+  "operator": "株式会社DCNET",
+  "operator_url": "https://www.dcnet.jp/",
+  "base": "https://firstshotjapan.com/",
+  "email": "hello@firstshotjapan.com",
+  "delivery": false,
+  "legal_approved": false,
+  "consultation": 20,
+  "prices": {"day":350,"week":1500,"month":2000,"custom":350},
+  "hours": {"day":8,"week":40,"month":40},
+  "languages":{"en":"EN","vi":"VI","ja":"JA","fr":"FR","zh-Hans":"简","zh-Hant":"繁"}
+}
